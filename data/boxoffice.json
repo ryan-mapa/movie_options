@@ -1,6 +1,6 @@
 {
-  "weekend": "Weekend of Nov 20-22, 2026",
-  "updated": "2026-11-27T21:43:34.682Z",
+  "weekend": "Weekend of Nov 27-29, 2026",
+  "updated": "2026-12-01T03:20:15.411Z",
   "sources": {
     "figures": "https://www.the-numbers.com/box-office-chart/weekend/",
     "artwork": "https://www.boxofficemojo.com/"
@@ -9,92 +9,92 @@
     {
       "rank": "1",
       "titles": "The Hunger Games: Sunrise on the Reaping",
-      "sales": 119.32,
-      "weekend": 119.32,
+      "sales": 231.2,
+      "weekend": 56.22,
       "links": "https://www.imdb.com/title/tt32558705/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
       "genre": "Action, &middot;, Adventure, &middot;, Fantasy, &middot;, Sci-Fi, &middot;, Thriller"
     },
     {
       "rank": "2",
-      "titles": "I Play Rocky",
-      "sales": 10.42,
-      "weekend": 9.32,
-      "links": "https://www.imdb.com/title/tt11995650/",
-      "imageUrls": "https://m.media-amazon.com/images/M/MV5BZTk4NjRhZjgtODAxYS00OTE3LWFhZjEtNmIyNzhhZDE0NTA3XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Biography, &middot;, Comedy, &middot;, Drama, &middot;, Sport"
+      "titles": "Focker-in-Law",
+      "sales": 38.65,
+      "weekend": 25.61,
+      "links": "https://www.imdb.com/title/tt34966140/",
+      "imageUrls": "https://m.media-amazon.com/images/M/MV5BOGI0NjhmMmEtNDAxZC00MDFjLThlNzUtYTUwMDkzMjMxNGIzXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
+      "genre": "Comedy, &middot;, Drama"
     },
     {
       "rank": "3",
+      "titles": "Disney’s Hexed",
+      "sales": 32.01,
+      "weekend": 20.13,
+      "links": "https://www.imdb.com/find/?q=Disney%E2%80%99s%20Hexed",
+      "imageUrls": "",
+      "genre": ""
+    },
+    {
+      "rank": "4",
       "titles": "Ebenezer",
-      "sales": 32.63,
-      "weekend": 7.79,
+      "sales": 47.71,
+      "weekend": 8.55,
       "links": "https://www.imdb.com/title/tt38773219/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
       "genre": "Adventure, &middot;, Comedy, &middot;, Drama, &middot;, Fantasy, &middot;, Thriller"
     },
     {
-      "rank": "4",
+      "rank": "5",
+      "titles": "I Play Rocky",
+      "sales": 22.76,
+      "weekend": 6.91,
+      "links": "https://www.imdb.com/title/tt11995650/",
+      "imageUrls": "https://m.media-amazon.com/images/M/MV5BZTk4NjRhZjgtODAxYS00OTE3LWFhZjEtNmIyNzhhZDE0NTA3XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
+      "genre": "Biography, &middot;, Comedy, &middot;, Drama, &middot;, Sport"
+    },
+    {
+      "rank": "6",
       "titles": "The Cat in the Hat",
-      "sales": 46.97,
-      "weekend": 6.7,
+      "sales": 55.83,
+      "weekend": 4.35,
       "links": "https://www.imdb.com/title/tt2321555/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
       "genre": "Adventure, &middot;, Animation, &middot;, Comedy, &middot;, Family, &middot;, Fantasy"
     },
     {
-      "rank": "5",
-      "titles": "Godzilla Minus Zero",
-      "sales": 54.7,
-      "weekend": 2.84,
-      "links": "https://www.imdb.com/title/tt34384661/",
-      "imageUrls": "https://m.media-amazon.com/images/M/MV5BYzY2OWFhMTgtODJhMi00NDIyLWIzNTQtYjc4MjE4YTBjYzllXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Action, &middot;, Drama, &middot;, Horror, &middot;, Sci-Fi, &middot;, Thriller"
-    },
-    {
-      "rank": "6",
-      "titles": "You Can See Everything",
-      "sales": 93.47,
-      "weekend": 2.52,
-      "links": "https://www.imdb.com/title/tt45368240/",
-      "imageUrls": "https://m.media-amazon.com/images/M/MV5BMDkwNGRiNjYtZTQ4MC00MWFhLWI3MjYtNzk1MDY2ZTNiY2Q4XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Biography, &middot;, Comedy, &middot;, Crime, &middot;, Documentary"
-    },
-    {
       "rank": "7",
-      "titles": "Wild Horse Nine",
-      "sales": 17.93,
-      "weekend": 2.46,
-      "links": "https://www.imdb.com/title/tt15799564/",
-      "imageUrls": "https://m.media-amazon.com/images/M/MV5BOTlkOGFlYWYtN2VlNC00NjNhLWIxYmMtNDVhZTQ4YmQ4ZTdiXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Action, &middot;, Comedy, &middot;, Crime, &middot;, Drama, &middot;, Thriller"
+      "titles": "Hershey",
+      "sales": 7.01,
+      "weekend": 4.06,
+      "links": "https://www.imdb.com/title/tt17055444/",
+      "imageUrls": "https://m.media-amazon.com/images/M/MV5BN2ViZTQ2N2QtZDRmMC00MTU2LTlhM2EtZjg2YzA0YzI4NzRkXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
+      "genre": "Biography, &middot;, Drama, &middot;, History, &middot;, Romance"
     },
     {
       "rank": "8",
-      "titles": "Ghost Soldier",
-      "sales": 12.49,
-      "weekend": 2.35,
-      "links": "https://www.imdb.com/title/tt38686316/",
-      "imageUrls": "https://m.media-amazon.com/images/M/MV5BZDM4MzMxZGUtZjE3Yi00YzE3LTlkNDktNWQ1MmEwMmZiZDEyXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Action, &middot;, Thriller"
+      "titles": "The Further Mis-Adventures of Cliff Booth",
+      "sales": 4.1,
+      "weekend": 2.6,
+      "links": "https://www.imdb.com/title/tt36408401/",
+      "imageUrls": "https://m.media-amazon.com/images/M/MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
+      "genre": "Action, &middot;, Comedy, &middot;, Crime, &middot;, Drama, &middot;, Thriller"
     },
     {
       "rank": "9",
-      "titles": "Ramayana: Rise of a Legend",
-      "sales": 28.51,
-      "weekend": 2.16,
-      "links": "https://www.imdb.com/find/?q=Ramayana%3A%20Rise%20of%20a%20Legend",
-      "imageUrls": "",
-      "genre": ""
+      "titles": "Paper Tiger",
+      "sales": 3.91,
+      "weekend": 1.93,
+      "links": "https://www.imdb.com/title/tt34385689/",
+      "imageUrls": "https://m.media-amazon.com/images/M/MV5BMWRlNDNmNGQtY2ExMy00OWI4LTllNWQtZjA5YWQzZmNlYmI4XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
+      "genre": "Crime, &middot;, Drama, &middot;, Thriller"
     },
     {
       "rank": "10",
-      "titles": "Wildwood",
-      "sales": 52.22,
-      "weekend": 2.13,
-      "links": "https://www.imdb.com/title/tt2056785/",
-      "imageUrls": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Adventure, &middot;, Animation, &middot;, Fantasy"
+      "titles": "Club Kid",
+      "sales": 6.2,
+      "weekend": 1.63,
+      "links": "https://www.imdb.com/title/tt38058097/",
+      "imageUrls": "https://m.media-amazon.com/images/M/MV5BNTNlYTY0NDgtYjc2Ny00YjU2LWFkYTEtMThlODc5MDFjNDBkXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
+      "genre": "Comedy, &middot;, Drama"
     }
   ]
 }
