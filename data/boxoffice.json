@@ -1,6 +1,6 @@
 {
   "weekend": "Weekend of Nov 27-29, 2026",
-  "updated": "2026-12-03T15:23:06.285Z",
+  "updated": "2026-12-04T21:15:59.906Z",
   "sources": {
     "figures": "https://www.the-numbers.com/box-office-chart/weekend/",
     "artwork": "https://www.boxofficemojo.com/"
@@ -90,8 +90,8 @@
     {
       "rank": "10",
       "titles": "Club Kid",
-      "sales": 6.2,
-      "weekend": 1.63,
+      "sales": 6.21,
+      "weekend": 1.65,
       "links": "https://www.imdb.com/title/tt38058097/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BNTNlYTY0NDgtYjc2Ny00YjU2LWFkYTEtMThlODc5MDFjNDBkXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
       "genre": "Comedy, &middot;, Drama"
