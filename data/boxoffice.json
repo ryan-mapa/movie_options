@@ -1,6 +1,6 @@
 {
   "weekend": "Weekend of Dec 4-6, 2026",
-  "updated": "2026-12-08T02:41:02.681Z",
+  "updated": "2026-12-10T03:47:53.676Z",
   "sources": {
     "figures": "https://www.the-numbers.com/box-office-chart/weekend/",
     "artwork": "https://www.boxofficemojo.com/"
@@ -49,7 +49,7 @@
       "weekend": 5.01,
       "links": "https://www.imdb.com/title/tt22084616/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Action, &middot;, Adventure"
+      "genre": ""
     },
     {
       "rank": "6",
@@ -67,7 +67,7 @@
       "weekend": 3.21,
       "links": "https://www.imdb.com/title/tt11995650/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BZTk4NjRhZjgtODAxYS00OTE3LWFhZjEtNmIyNzhhZDE0NTA3XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Biography, &middot;, Comedy, &middot;, Drama, &middot;, Sport"
+      "genre": ""
     },
     {
       "rank": "8",
@@ -76,7 +76,7 @@
       "weekend": 2.7,
       "links": "https://www.imdb.com/title/tt36415529/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Drama, &middot;, Music"
+      "genre": ""
     },
     {
       "rank": "9",
@@ -85,7 +85,7 @@
       "weekend": 1.63,
       "links": "https://www.imdb.com/title/tt2321555/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Adventure, &middot;, Animation, &middot;, Comedy, &middot;, Family, &middot;, Fantasy"
+      "genre": ""
     },
     {
       "rank": "10",
