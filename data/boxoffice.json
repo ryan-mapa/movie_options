@@ -1,6 +1,6 @@
 {
   "weekend": "Weekend of Dec 4-6, 2026",
-  "updated": "2026-12-11T06:15:37.615Z",
+  "updated": "2026-12-12T06:13:58.973Z",
   "sources": {
     "figures": "https://www.the-numbers.com/box-office-chart/weekend/",
     "artwork": "https://www.boxofficemojo.com/"
@@ -13,7 +13,7 @@
       "weekend": 22.14,
       "links": "https://www.imdb.com/title/tt32558705/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
+      "genre": "Action, &middot;, Adventure, &middot;, Fantasy, &middot;, Sci-Fi, &middot;, Thriller"
     },
     {
       "rank": "2",
@@ -22,7 +22,7 @@
       "weekend": 9.05,
       "links": "https://www.imdb.com/title/tt34966140/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BOGI0NjhmMmEtNDAxZC00MDFjLThlNzUtYTUwMDkzMjMxNGIzXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
+      "genre": "Comedy, &middot;, Drama"
     },
     {
       "rank": "3",
@@ -31,7 +31,7 @@
       "weekend": 7.56,
       "links": "https://www.imdb.com/title/tt32432428/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Action, &middot;, Comedy"
+      "genre": ""
     },
     {
       "rank": "4",
@@ -49,7 +49,7 @@
       "weekend": 5.01,
       "links": "https://www.imdb.com/title/tt22084616/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
+      "genre": "Action, &middot;, Adventure"
     },
     {
       "rank": "6",
@@ -58,7 +58,7 @@
       "weekend": 4.27,
       "links": "https://www.imdb.com/title/tt38773219/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
+      "genre": "Adventure, &middot;, Comedy, &middot;, Drama, &middot;, Fantasy, &middot;, Thriller"
     },
     {
       "rank": "7",
@@ -76,7 +76,7 @@
       "weekend": 2.7,
       "links": "https://www.imdb.com/title/tt36415529/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
+      "genre": "Drama, &middot;, Music"
     },
     {
       "rank": "9",
@@ -85,7 +85,7 @@
       "weekend": 1.63,
       "links": "https://www.imdb.com/title/tt2321555/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Adventure, &middot;, Animation, &middot;, Comedy, &middot;, Family, &middot;, Fantasy"
+      "genre": ""
     },
     {
       "rank": "10",
@@ -94,7 +94,7 @@
       "weekend": 1.21,
       "links": "https://www.imdb.com/title/tt17055444/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BN2ViZTQ2N2QtZDRmMC00MTU2LTlhM2EtZjg2YzA0YzI4NzRkXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
+      "genre": "Biography, &middot;, Drama, &middot;, History, &middot;, Romance"
     }
   ]
 }
