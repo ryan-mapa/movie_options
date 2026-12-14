@@ -1,6 +1,6 @@
 {
-  "weekend": "Weekend of Dec 4-6, 2026",
-  "updated": "2026-12-13T04:57:43.615Z",
+  "weekend": "Weekend of Dec 11-13, 2026",
+  "updated": "2026-12-14T04:01:35.448Z",
   "sources": {
     "figures": "https://www.the-numbers.com/box-office-chart/weekend/",
     "artwork": "https://www.boxofficemojo.com/"
@@ -8,93 +8,93 @@
   "movies": [
     {
       "rank": "1",
+      "titles": "Zero A.D.: The Birth of Christ",
+      "sales": 14.02,
+      "weekend": 14.02,
+      "links": "https://www.imdb.com/title/tt34491649/",
+      "imageUrls": "https://m.media-amazon.com/images/M/MV5BZTgzOGI2MjgtZDg3NC00NDI4LWIwYTAtZjc1OTNhZjk0Y2Y2XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
+      "genre": ""
+    },
+    {
+      "rank": "2",
       "titles": "The Hunger Games: Sunrise on the Reaping",
-      "sales": 268.24,
-      "weekend": 22.14,
+      "sales": 289.86,
+      "weekend": 13.18,
       "links": "https://www.imdb.com/title/tt32558705/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
       "genre": "Action, &middot;, Adventure, &middot;, Fantasy, &middot;, Sci-Fi, &middot;, Thriller"
     },
     {
-      "rank": "2",
+      "rank": "3",
       "titles": "Focker In-Law",
-      "sales": 54.18,
-      "weekend": 9.05,
+      "sales": 63.85,
+      "weekend": 6,
       "links": "https://www.imdb.com/title/tt34966140/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BOGI0NjhmMmEtNDAxZC00MDFjLThlNzUtYTUwMDkzMjMxNGIzXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Comedy, &middot;, Drama"
-    },
-    {
-      "rank": "3",
-      "titles": "Violent Night 2",
-      "sales": 7.56,
-      "weekend": 7.56,
-      "links": "https://www.imdb.com/title/tt32432428/",
-      "imageUrls": "https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Action, &middot;, Comedy"
+      "genre": ""
     },
     {
       "rank": "4",
       "titles": "Disney’s Hexed",
-      "sales": 41.71,
-      "weekend": 7.03,
+      "sales": 47.84,
+      "weekend": 4.5,
       "links": "https://www.imdb.com/find/?q=Disney%E2%80%99s%20Hexed",
       "imageUrls": "",
       "genre": ""
     },
     {
       "rank": "5",
-      "titles": "Spider-Man: Brand New Day",
-      "sales": 964.09,
-      "weekend": 5.01,
-      "links": "https://www.imdb.com/title/tt22084616/",
-      "imageUrls": "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
-    },
-    {
-      "rank": "6",
       "titles": "Ebenezer",
-      "sales": 54.45,
-      "weekend": 4.27,
+      "sales": 60,
+      "weekend": 3.58,
       "links": "https://www.imdb.com/title/tt38773219/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
       "genre": "Adventure, &middot;, Comedy, &middot;, Drama, &middot;, Fantasy, &middot;, Thriller"
     },
     {
+      "rank": "6",
+      "titles": "Violent Night 2",
+      "sales": 13.68,
+      "weekend": 3.5,
+      "links": "https://www.imdb.com/title/tt32432428/",
+      "imageUrls": "https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
+      "genre": ""
+    },
+    {
       "rank": "7",
+      "titles": "The Odyssey",
+      "sales": 628.85,
+      "weekend": 3.25,
+      "links": "https://www.imdb.com/title/tt33764258/",
+      "imageUrls": "https://m.media-amazon.com/images/M/MV5BNTcyNmJlZmQtNDUwYy00NDBjLTg1NGQtYTY2Y2UxMWM3NmI1XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
+      "genre": ""
+    },
+    {
+      "rank": "8",
+      "titles": "Project Hail Mary",
+      "sales": 346.55,
+      "weekend": 2.5,
+      "links": "https://www.imdb.com/title/tt12042730/",
+      "imageUrls": "https://m.media-amazon.com/images/M/MV5BNTkwNzJiYTctNzI3NC00NjE1LTlhYjktY2Q5MTdmMWFmNzcxXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
+      "genre": "Adventure, &middot;, Comedy, &middot;, Sci-Fi"
+    },
+    {
+      "rank": "9",
       "titles": "I Play Rocky",
-      "sales": 28.24,
-      "weekend": 3.21,
+      "sales": 32.16,
+      "weekend": 2.32,
       "links": "https://www.imdb.com/title/tt11995650/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BZTk4NjRhZjgtODAxYS00OTE3LWFhZjEtNmIyNzhhZDE0NTA3XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
       "genre": ""
     },
     {
-      "rank": "8",
-      "titles": "Behemoth!",
-      "sales": 2.7,
-      "weekend": 2.7,
-      "links": "https://www.imdb.com/title/tt36415529/",
-      "imageUrls": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
-    },
-    {
-      "rank": "9",
-      "titles": "The Cat in the Hat",
-      "sales": 58.08,
-      "weekend": 1.63,
-      "links": "https://www.imdb.com/title/tt2321555/",
-      "imageUrls": "https://m.media-amazon.com/images/M/MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Adventure, &middot;, Animation, &middot;, Comedy, &middot;, Family, &middot;, Fantasy"
-    },
-    {
       "rank": "10",
-      "titles": "Hershey",
-      "sales": 10.05,
-      "weekend": 1.21,
-      "links": "https://www.imdb.com/title/tt17055444/",
-      "imageUrls": "https://m.media-amazon.com/images/M/MV5BN2ViZTQ2N2QtZDRmMC00MTU2LTlhM2EtZjg2YzA0YzI4NzRkXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Biography, &middot;, Drama, &middot;, History, &middot;, Romance"
+      "titles": "George Michael: The Faith Tour",
+      "sales": 2.14,
+      "weekend": 2.14,
+      "links": "https://www.imdb.com/title/tt40564737/",
+      "imageUrls": "https://m.media-amazon.com/images/M/MV5BZDdhODczOGItNGRkYi00YTBkLTgzNDMtYWU1YTU1NmI4MzRiXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
+      "genre": "Documentary, &middot;, Music"
     }
   ]
 }
