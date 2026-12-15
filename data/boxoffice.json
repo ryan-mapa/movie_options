@@ -1,6 +1,6 @@
 {
   "weekend": "Weekend of Dec 11-13, 2026",
-  "updated": "2026-12-14T04:01:35.448Z",
+  "updated": "2026-12-15T10:24:02.241Z",
   "sources": {
     "figures": "https://www.the-numbers.com/box-office-chart/weekend/",
     "artwork": "https://www.boxofficemojo.com/"
@@ -9,20 +9,20 @@
     {
       "rank": "1",
       "titles": "Zero A.D.: The Birth of Christ",
-      "sales": 14.02,
-      "weekend": 14.02,
+      "sales": 14.44,
+      "weekend": 14.44,
       "links": "https://www.imdb.com/title/tt34491649/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BZTgzOGI2MjgtZDg3NC00NDI4LWIwYTAtZjc1OTNhZjk0Y2Y2XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
+      "genre": "Drama, &middot;, Thriller"
     },
     {
       "rank": "2",
       "titles": "The Hunger Games: Sunrise on the Reaping",
-      "sales": 289.86,
-      "weekend": 13.18,
+      "sales": 290.05,
+      "weekend": 13.37,
       "links": "https://www.imdb.com/title/tt32558705/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Action, &middot;, Adventure, &middot;, Fantasy, &middot;, Sci-Fi, &middot;, Thriller"
+      "genre": ""
     },
     {
       "rank": "3",
@@ -36,8 +36,8 @@
     {
       "rank": "4",
       "titles": "Disney’s Hexed",
-      "sales": 47.84,
-      "weekend": 4.5,
+      "sales": 47.85,
+      "weekend": 4.51,
       "links": "https://www.imdb.com/find/?q=Disney%E2%80%99s%20Hexed",
       "imageUrls": "",
       "genre": ""
@@ -45,8 +45,8 @@
     {
       "rank": "5",
       "titles": "Ebenezer",
-      "sales": 60,
-      "weekend": 3.58,
+      "sales": 60.05,
+      "weekend": 3.62,
       "links": "https://www.imdb.com/title/tt38773219/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
       "genre": "Adventure, &middot;, Comedy, &middot;, Drama, &middot;, Fantasy, &middot;, Thriller"
@@ -54,8 +54,8 @@
     {
       "rank": "6",
       "titles": "Violent Night 2",
-      "sales": 13.68,
-      "weekend": 3.5,
+      "sales": 13.73,
+      "weekend": 3.55,
       "links": "https://www.imdb.com/title/tt32432428/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
       "genre": ""
@@ -63,35 +63,35 @@
     {
       "rank": "7",
       "titles": "The Odyssey",
-      "sales": 628.85,
-      "weekend": 3.25,
+      "sales": 628.96,
+      "weekend": 3.36,
       "links": "https://www.imdb.com/title/tt33764258/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BNTcyNmJlZmQtNDUwYy00NDBjLTg1NGQtYTY2Y2UxMWM3NmI1XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
+      "genre": "Action, &middot;, Adventure, &middot;, Drama, &middot;, Fantasy"
     },
     {
       "rank": "8",
       "titles": "Project Hail Mary",
-      "sales": 346.55,
-      "weekend": 2.5,
+      "sales": 346.66,
+      "weekend": 2.61,
       "links": "https://www.imdb.com/title/tt12042730/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BNTkwNzJiYTctNzI3NC00NjE1LTlhYjktY2Q5MTdmMWFmNzcxXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Adventure, &middot;, Comedy, &middot;, Sci-Fi"
+      "genre": ""
     },
     {
       "rank": "9",
       "titles": "I Play Rocky",
-      "sales": 32.16,
-      "weekend": 2.32,
+      "sales": 32.13,
+      "weekend": 2.28,
       "links": "https://www.imdb.com/title/tt11995650/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BZTk4NjRhZjgtODAxYS00OTE3LWFhZjEtNmIyNzhhZDE0NTA3XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
+      "genre": "Biography, &middot;, Comedy, &middot;, Drama, &middot;, Sport"
     },
     {
       "rank": "10",
       "titles": "George Michael: The Faith Tour",
-      "sales": 2.14,
-      "weekend": 2.14,
+      "sales": 2.26,
+      "weekend": 2.26,
       "links": "https://www.imdb.com/title/tt40564737/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BZDdhODczOGItNGRkYi00YTBkLTgzNDMtYWU1YTU1NmI4MzRiXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
       "genre": "Documentary, &middot;, Music"
