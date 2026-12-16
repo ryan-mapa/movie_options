@@ -1,6 +1,6 @@
 {
   "weekend": "Weekend of Dec 11-13, 2026",
-  "updated": "2026-12-15T10:24:02.241Z",
+  "updated": "2026-12-16T06:11:08.834Z",
   "sources": {
     "figures": "https://www.the-numbers.com/box-office-chart/weekend/",
     "artwork": "https://www.boxofficemojo.com/"
@@ -13,7 +13,7 @@
       "weekend": 14.44,
       "links": "https://www.imdb.com/title/tt34491649/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BZTgzOGI2MjgtZDg3NC00NDI4LWIwYTAtZjc1OTNhZjk0Y2Y2XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Drama, &middot;, Thriller"
+      "genre": ""
     },
     {
       "rank": "2",
@@ -22,7 +22,7 @@
       "weekend": 13.37,
       "links": "https://www.imdb.com/title/tt32558705/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
+      "genre": "Action, &middot;, Adventure, &middot;, Fantasy, &middot;, Sci-Fi, &middot;, Thriller"
     },
     {
       "rank": "3",
@@ -31,7 +31,7 @@
       "weekend": 6,
       "links": "https://www.imdb.com/title/tt34966140/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BOGI0NjhmMmEtNDAxZC00MDFjLThlNzUtYTUwMDkzMjMxNGIzXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
+      "genre": "Comedy, &middot;, Drama"
     },
     {
       "rank": "4",
@@ -58,7 +58,7 @@
       "weekend": 3.55,
       "links": "https://www.imdb.com/title/tt32432428/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
+      "genre": "Action, &middot;, Comedy"
     },
     {
       "rank": "7",
@@ -85,7 +85,7 @@
       "weekend": 2.28,
       "links": "https://www.imdb.com/title/tt11995650/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BZTk4NjRhZjgtODAxYS00OTE3LWFhZjEtNmIyNzhhZDE0NTA3XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Biography, &middot;, Comedy, &middot;, Drama, &middot;, Sport"
+      "genre": ""
     },
     {
       "rank": "10",
