@@ -1,6 +1,6 @@
 {
   "weekend": "Weekend of Dec 11-13, 2026",
-  "updated": "2026-12-16T21:27:01.921Z",
+  "updated": "2026-12-17T18:07:35.071Z",
   "sources": {
     "figures": "https://www.the-numbers.com/box-office-chart/weekend/",
     "artwork": "https://www.boxofficemojo.com/"
@@ -22,7 +22,7 @@
       "weekend": 13.37,
       "links": "https://www.imdb.com/title/tt32558705/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": ""
+      "genre": "Action, &middot;, Adventure, &middot;, Fantasy, &middot;, Sci-Fi, &middot;, Thriller"
     },
     {
       "rank": "3",
@@ -49,7 +49,7 @@
       "weekend": 3.62,
       "links": "https://www.imdb.com/title/tt38773219/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Adventure, &middot;, Comedy, &middot;, Drama, &middot;, Fantasy, &middot;, Thriller"
+      "genre": ""
     },
     {
       "rank": "6",
@@ -74,8 +74,8 @@
       "titles": "Project Hail Mary",
       "sales": 346.66,
       "weekend": 2.61,
-      "links": "https://www.imdb.com/title/tt12042730/",
-      "imageUrls": "https://m.media-amazon.com/images/M/MV5BNTkwNzJiYTctNzI3NC00NjE1LTlhYjktY2Q5MTdmMWFmNzcxXkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
+      "links": "https://www.imdb.com/find/?q=Project%20Hail%20Mary",
+      "imageUrls": "",
       "genre": ""
     },
     {
@@ -85,7 +85,7 @@
       "weekend": 2.28,
       "links": "https://www.imdb.com/title/tt11995650/",
       "imageUrls": "https://m.media-amazon.com/images/M/MV5BZTk4NjRhZjgtODAxYS00OTE3LWFhZjEtNmIyNzhhZDE0NTA3XkEyXkFqcGc@._V1_SY500_CR0,0,337,500_AL_.jpg",
-      "genre": "Biography, &middot;, Comedy, &middot;, Drama, &middot;, Sport"
+      "genre": ""
     },
     {
       "rank": "10",
